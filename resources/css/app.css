@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .nav-link { @apply rounded px-1 py-2 text-stone-600 hover:text-stone-900 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-600 dark:text-stone-300 dark:hover:text-white; }
+    .nav-link.is-active { @apply border-b-2 border-amber-700 text-stone-900 dark:border-amber-400 dark:text-white; }
+    .mobile-link { @apply block rounded px-2 py-3 text-stone-700 hover:bg-stone-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-600 dark:text-stone-200 dark:hover:bg-stone-800; }
+    .mobile-link.is-active { @apply font-semibold text-amber-700 dark:text-amber-400; }
+    .skill-badge { @apply rounded-full border border-stone-300 bg-stone-100 px-3 py-1 text-sm font-medium text-stone-800 dark:border-stone-700 dark:bg-stone-800 dark:text-stone-100; }
+    .skill-badge-learning { @apply border-dashed border-amber-700 bg-transparent text-amber-800 dark:border-amber-400 dark:text-amber-300; }
+    .tool-tag { @apply rounded bg-stone-200 px-2 py-1 font-mono text-xs text-stone-800 dark:bg-stone-800 dark:text-stone-200; }
+    .filter-btn { @apply rounded-full border border-stone-400 px-4 py-2 text-sm font-semibold text-stone-800 hover:bg-stone-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-600 dark:border-stone-600 dark:text-stone-100 dark:hover:bg-stone-800; }
+    .filter-btn[aria-pressed="true"] { @apply border-amber-700 bg-amber-700 text-white hover:bg-amber-800 dark:border-amber-400 dark:bg-amber-400 dark:text-stone-950 dark:hover:bg-amber-300; }
+    .contact-link { @apply inline-flex items-center gap-3 rounded font-medium text-stone-800 hover:text-amber-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-amber-600 dark:text-stone-100 dark:hover:text-amber-400; }
+    .form-field { @apply mt-1 block w-full rounded-md border border-stone-400 bg-white px-3 py-2 text-stone-900 focus:border-amber-700 focus:outline-none focus:ring-2 focus:ring-amber-600 dark:border-stone-600 dark:bg-stone-900 dark:text-stone-50; }
+    .form-field[aria-invalid="true"] { @apply border-red-700 dark:border-red-400; }
+    .form-error { @apply mt-1 text-sm font-medium text-red-700 dark:text-red-300; }
+}
+
+.typing-cursor { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .typing-cursor { animation: none; }
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Database diagram illustration">
+  <rect width="640" height="400" fill="#0f766e"/>
+  <g fill="#f0fdfa" opacity="0.95">
+    <rect x="60" y="70" width="150" height="110" rx="10"/>
+    <rect x="270" y="50" width="150" height="130" rx="10"/>
+    <rect x="450" y="210" width="130" height="110" rx="10"/>
+    <rect x="90" y="240" width="160" height="100" rx="10"/>
+  </g>
+  <g stroke="#fbbf24" stroke-width="4" fill="none">
+    <path d="M210 125h60"/>
+    <path d="M345 180v70h105"/>
+    <path d="M135 180v60"/>
+  </g>
+  <g fill="#0f766e">
+    <rect x="76" y="92" width="90" height="10" rx="5"/><rect x="76" y="116" width="118" height="8" rx="4"/><rect x="76" y="136" width="100" height="8" rx="4"/>
+    <rect x="286" y="72" width="90" height="10" rx="5"/><rect x="286" y="96" width="118" height="8" rx="4"/><rect x="286" y="116" width="100" height="8" rx="4"/><rect x="286" y="136" width="80" height="8" rx="4"/>
+    <rect x="466" y="232" width="80" height="10" rx="5"/><rect x="466" y="256" width="100" height="8" rx="4"/>
+    <rect x="106" y="262" width="90" height="10" rx="5"/><rect x="106" y="286" width="120" height="8" rx="4"/>
+  </g>
+</svg>
